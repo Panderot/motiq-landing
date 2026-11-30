@@ -592,6 +592,8 @@
   label.onay input { flex: none; width: 20px; height: 20px; margin-top: 3px; accent-color: var(--orange); cursor: pointer; }
   .ode-btn { justify-content: center; font-size: 16px !important; padding: 15px 28px !important; }
   .ode-btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+  .hesap-not { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 16px; padding: 12px 14px; border: 1px solid var(--border-bright); border-radius: 12px; background: var(--surface); font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+  .hesap-not .material-symbols-outlined { flex: none; font-size: 20px; color: var(--orange); margin-top: 1px; }
   .ode-not { margin-top: 12px; font-size: 13px; color: var(--text-dim); line-height: 1.6; }
   .ode-uyari { margin-top: 10px; font-size: 14px; font-weight: 600; color: var(--orange); }
   @media (max-width: 720px) {
@@ -697,6 +699,7 @@
       <div class="policy-section">
         <h2>4. Confirm and pay</h2>
         <label class="onay"><input type="checkbox" id="onay"><span>I have read and accept the <a href="pre-information-form.html" target="_blank" rel="noopener">Pre-Information Form</a>, the <a href="distance-sales-agreement.html" target="_blank" rel="noopener">Distance Sales Agreement</a> and the <a href="app-licence-terms.html" target="_blank" rel="noopener">App Licence Terms</a>. I understand that this is a digital product delivered instantly and that there is therefore no right of withdrawal.</span></label>
+        <p class="hesap-not"><span class="material-symbols-outlined" aria-hidden="true">mail</span><span>Use the e-mail address of your Fixnote account on the payment page; we'll activate your licence on that account.</span></p>
         <a id="ode-btn" class="btn-primary ode-btn" href="#onay" aria-disabled="true"><span id="ode-btn-yazi">Order on WhatsApp · 4,790 TL</span></a>
         <p id="ode-uyari" class="ode-uyari" role="alert" hidden></p>
         <p id="ode-not" class="ode-not">We confirm your order on WhatsApp and send you the payment details there.</p>
